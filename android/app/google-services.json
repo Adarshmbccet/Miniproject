@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1097570417868",
+    "project_id": "babygrowfixed",
+    "storage_bucket": "babygrowfixed.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1097570417868:android:6928413dd1cd6e3e529669",
+        "android_client_info": {
+          "package_name": "com.example.baby_grow_fixed"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyApch2ePAoRC2iP6UV5SHMP5KXZLDvB2ic"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

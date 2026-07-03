@@ -1,0 +1,20 @@
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- 🌹 Background -->
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:startColor="#e089d7"
+                android:endColor="#e084dd"
+                android:angle="45"/>
+        </shape>
+    </item>
+
+    <!-- 🖼️ Logo -->
+    <item>
+        <bitmap
+            android:gravity="center"
+            android:src="@drawable/logo"/>
+    </item>
+
+</layer-list>
